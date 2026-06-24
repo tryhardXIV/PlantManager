@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Сенполія",
+        "last_watering": "2026-06-24",
+        "frequency": 3
+    },
+    {
+        "name": "ggg",
+        "last_watering": "2026-06-17",
+        "frequency": 15
+    },
+    {
+        "name": "fffffff",
+        "last_watering": "2026-06-24",
+        "frequency": 1
+    },
+    {
+        "name": "ааааа",
+        "last_watering": "2026-06-20",
+        "frequency": 2
+    },
+    {
+        "name": "ddddddddd",
+        "last_watering": "2026-06-20",
+        "frequency": 2
+    }
+]
